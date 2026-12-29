@@ -31,7 +31,7 @@ export default function About() {
         </a>{" "}
         or have a use case you would like to discuss:{" "}
         <a
-          href="mailto:vorstand@sine.foundation"
+          href="mailto:polytune@sine.foundation"
           className="underline decoration-sine-purple decoration-4"
         >
           polytune@sine.foundation

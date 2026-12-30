@@ -17,7 +17,7 @@
     "react-dom": "^19.0.3",
     "tailwindcss": "^4.0.5",
     "uuid": "^14.0.0",
-    "vercel": "^48.12.1"
+    "vercel": "^69.11.1"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
